@@ -1,0 +1,12 @@
+{
+  "name": "Kommpass — German for your move to Germany",
+  "short_name": "Kommpass",
+  "description": "German from A1 to B2 for work in Germany and Switzerland, with job German, exam-style practice and a Germany hub.",
+  "start_url": "./app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efeae0",
+  "theme_color": "#efeae0",
+  "lang": "en",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
