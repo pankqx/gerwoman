@@ -11,7 +11,7 @@
   --surface-2: #e6e0d3;
   --ink: #16140f;
   --ink-2: #4a463d;
-  --muted: #6b665b;
+  --muted: #5e594f;
   --line: #16140f24;
   --red: #c9281d;
   --yellow: #e7a600;
@@ -21,7 +21,7 @@
   /* noun genders: der = blue, die = red, das = gold (always shown with the article too, never colour alone) */
   --der: #1d48b0;
   --die: #c9281d;
-  --das: #9a6c00;
+  --das: #855c00;
 }
 [data-theme='dark'] {
   color-scheme: dark;

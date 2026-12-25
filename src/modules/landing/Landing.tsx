@@ -311,13 +311,13 @@ export function Landing() {
               { t: 'Learn a little, daily', b: 'A lesson, your reviews and one useful thing about life in Germany. Ten minutes counts. Your streak and route show the progress.' },
               { t: 'Practise the real thing', b: 'Rehearse the interview, the Anmeldung, the doctor and the exam before they happen, so the day itself feels familiar.' },
             ].map((s, i) => (
-              <Reveal key={s.t} delay={i * 0.08}>
-                <li className="relative h-full border-t-4 border-ink pt-6">
-                  <span className="display text-6xl font-semibold text-ink/15">0{i + 1}</span>
+              <li key={s.t} className="relative h-full border-t-4 border-ink pt-6">
+                <Reveal delay={i * 0.08}>
+                  <span className="display text-6xl font-semibold text-ink/15" aria-hidden="true">0{i + 1}</span>
                   <h3 className="display mt-2 text-2xl font-semibold">{s.t}</h3>
                   <p className="mt-3 leading-relaxed text-ink-2">{s.b}</p>
-                </li>
-              </Reveal>
+                </Reveal>
+              </li>
             ))}
           </ol>
         </section>
